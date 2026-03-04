@@ -102,10 +102,10 @@ class _PokemonScreenState extends State<PokemonScreen> {
               ),
               child: _loading
                   ? const CircularProgressIndicator(color: Colors.white)
-                : const Text(
-                    'Buscar',
-                    style: TextStyle(fontSize: 16),
-                  ),
+                  : const Text(
+                      'Buscar',
+                      style: TextStyle(fontSize: 16),
+                    ),
             ),
             const SizedBox(height: 20),
             if (_searched && _error.isNotEmpty)
@@ -123,8 +123,7 @@ class _PokemonScreenState extends State<PokemonScreen> {
               ),
               const SizedBox(height: 10),
               Image.network(
-                _pokemon!['sprites']['other']['official-artwork']
-                    ['front_default'],
+                _pokemon!['sprites']['other']['official-artwork']['front_default'],
                 width: 200,
                 height: 200,
               ),
